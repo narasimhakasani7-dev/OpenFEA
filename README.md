@@ -90,7 +90,7 @@ Whether you are a student learning finite element methods or an experienced simu
 
 Let’s learn, simulate, validate and engineer together.
 
-⸻
+⸻ 
 
 ⭐ If you find this project interesting, star the repository and share it with fellow engineers.
 
